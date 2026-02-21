@@ -1,0 +1,34 @@
+Striver A2Z DSA Solutions Repository
+
+This repository provides structured solutions to the Striver A2Z DSA Sheet, organized topic-wise for clarity and systematic learning.
+
+Each problem is implemented in Java and documented in a clean, readable format. Every solution file includes:
+
+Brute Force approach (where applicable)
+
+Better approach (if available)
+
+Optimal approach
+
+Time Complexity analysis
+
+Space Complexity analysis
+
+The goal of this repository is to serve as a structured reference for understanding problem-solving patterns and strengthening core Data Structures and Algorithms concepts.
+
+Problems are added consistently, one file per question, maintaining discipline and organization throughout the entire A2Z roadmap.
+
+This repository can be used as:
+
+A topic-wise DSA reference
+
+A revision resource
+
+A guide to understanding optimized approaches
+
+A demonstration of structured coding practice
+
+Language Used: Java
+Focus: Clarity, Optimization, and Pattern Recognition
+
+Building strong fundamentals. One problem at a time.
